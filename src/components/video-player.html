@@ -1,0 +1,54 @@
+<div class="video-player-container" id="videoPlayerContainer" style="display: none;">
+  <div class="video-player-wrapper">
+      <div class="video-player-main">
+          <div class="video-player" id="videoPlayer">
+              <!-- YouTube iframe will be inserted here -->
+          </div>
+          
+          <div class="video-player-info">
+              <h1 class="video-player-title" id="videoPlayerTitle">Judul Video</h1>
+              
+              <div class="video-player-meta">
+                  <div class="video-player-channel" id="videoPlayerChannel">Nama Channel</div>
+                  
+                  <div class="video-player-actions">
+                      <button class="video-player-action" id="likeBtn">
+                          <i class="fas fa-thumbs-up"></i>
+                          <span>Suka</span>
+                      </button>
+                      <button class="video-player-action" id="dislikeBtn">
+                          <i class="fas fa-thumbs-down"></i>
+                          <span>Tidak Suka</span>
+                      </button>
+                      <button class="video-player-action" id="shareBtn">
+                          <i class="fas fa-share"></i>
+                          <span>Bagikan</span>
+                      </button>
+                      <button class="video-player-action" id="saveBtn">
+                          <i class="fas fa-save"></i>
+                          <span>Simpan</span>
+                      </button>
+                  </div>
+              </div>
+              
+              <div class="video-player-description">
+                  <div class="video-player-description-text" id="videoPlayerDescription">
+                      Deskripsi video akan muncul di sini.
+                  </div>
+              </div>
+              
+              <div class="autoplay-toggle">
+                  <input type="checkbox" id="autoplayToggle" checked>
+                  <label for="autoplayToggle">Putar otomatis video berikutnya</label>
+              </div>
+          </div>
+          
+          <div class="up-next">
+              <h3 class="up-next-title">Selanjutnya</h3>
+              <div class="up-next-list" id="upNextList">
+                  <!-- Up next videos will be inserted here -->
+              </div>
+          </div>
+      </div>
+  </div>
+</div>

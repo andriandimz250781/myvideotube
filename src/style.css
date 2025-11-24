@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #0f0f0f;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  height: 56px;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff0000;
+}
+
+.search-container {
+  display: flex;
+  flex: 0 1 500px;
+  max-width: 500px;
+}
+
+.search-container input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 2px 0 0 2px;
+  font-size: 16px;
+}
+
+.search-container button {
+  padding: 8px 16px;
+  background: #f8f8f8;
+  border: 1px solid #ccc;
+  border-left: none;
+  border-radius: 0 2px 2px 0;
+  cursor: pointer;
+}
+
+.header-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+}
+
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+/* Container utama */
+.container {
+  display: flex;
+  padding-top: 12px;
+}
+
+/* Sidebar kiri */
+.sidebar {
+  width: 240px;
+  padding: 12px 0;
+  position: sticky;
+  top: 56px;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  cursor: pointer;
+}
+
+.sidebar li:hover,
+.sidebar li.active {
+  background: #e5e5e5;
+}
+
+/* Konten utama */
+.main-content {
+  flex: 1;
+  padding: 0 16px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.video-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.thumbnail {
+  height: 168px;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.video-info {
+  display: flex;
+  padding: 12px;
+  gap: 12px;
+}
+
+.video-info img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.video-info h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.video-info p {
+  font-size: 14px;
+  color: #606060;
+}
+
+/* Sidebar kanan */
+.right-sidebar {
+  width: 300px;
+  padding: 0 16px;
+  display: none; /* Sembunyikan di mobile */
+}
+
+.trending h3 {
+  margin-bottom: 16px;
+}
+
+.trending-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.trending-item div:first-child {
+  font-size: 24px;
+}
+
+/* Responsif */
+@media (max-width: 1200px) {
+  .right-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .search-container {
+    flex: 1;
+    max-width: none;
+  }
+  .video-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}

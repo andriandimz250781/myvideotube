@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MYVIDEOTUBE - YouTube Premium Clone</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="src/styles/main.css" />
+    <link rel="stylesheet" href="src/styles/video-player.css" />
+  </head>
+  <body>
+    <!-- Header Component -->
+    <div id="header-container"></div>
+
+    <!-- Navigation Component -->
+    <div id="nav-container"></div>
+
+    <!-- Video Player Component -->
+    <div id="video-player-container"></div>
+
+    <main>
+      <h2 class="category-title" id="categoryTitle">Video Beranda</h2>
+      <div class="video-grid" id="videoGrid">
+        <div class="loading">Memuat video...</div>
+      </div>
+    </main>
+
+    <footer>&copy; 2023 MYVIDEOTUBE - Created by DimsM01</footer>
+
+    <!-- Profile Modal Component -->
+    <div id="profile-modal-container"></div>
+
+    <!-- Load JavaScript Files -->
+    <script src="src/scripts/api.js"></script>
+    <script src="src/scripts/ui.js"></script>
+    <script src="src/scripts/video-player.js"></script>
+    <script src="src/scripts/app.js"></script>
+  </body>
+</html>
